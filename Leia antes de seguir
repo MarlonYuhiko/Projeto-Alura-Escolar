@@ -1,0 +1,8 @@
+Esta Linha a seguir representa de forma direta, o foncionamento de alguns projetos adiantes para o alura escolar.
+abaixo, temos pong, ou tenis para dois, um dos primeiros jogos ja criados na historia, e irei lhe ensinar a usar e jogar
+primeiro, como abrir o arquivo, antes de qualquer passo, verifique em seu cmd, se há python em seu computador para isso digite ".py" se houver resquicio de uma versão do mesmo, ok, caso contrario busque instalar o mesmo
+segundo passo, ao baixar o arquivo o coloque em uma pasta na area inicial, e nomeie o mesmo de "pong.py"
+abra o arquivo, e se divirta
+algumas dicas. para alterar o nome dos "jogadores" basta abrir a script do mesmo e alterar "jogador 1" e "jogador 2"
+para jogar, o "jogador 1" deve rebater a bola usando ou a tecla (W ou S) e para o "jogador 2" as teclas (seta para cima, ou seta para baixo)
+se divirta
